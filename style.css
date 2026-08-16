@@ -25,31 +25,40 @@
     display: flex;
     height: 41px;
     font-size: 14px;
-    font-weight: 700;
+    font-weight: 400;
     line-height: 41px;    
     margin-left: 0;
+    color: #FFFFFFB2;
 }
 
 .nav-home {
     width: 46px;
     margin-left: 351.91px;
-    text-decoration: underline;
-    color:#FFFFFF ;
     margin-top: 18px;
+}
+.nav-home:hover {
+    text-decoration: underline;
+    font-weight: 700;
 }
 .nav-about {
     width: 52px;
     font-weight: 400;
-    color:#FFFFFFB2;
     margin-top: 18px;
     margin-left: 31px;
+}
+.nav-about:hover {
+    text-decoration: underline;
+    font-weight: 700;
 }
 .nav-contact {
     width: 69px;
     font-weight: 400;
-    color: #FFFFFFB2;
     margin-top: 18px;
     margin-left: 31px;
+}
+.nav-contact:hover {
+    text-decoration: underline;
+    font-weight: 700;
 }
 .nav-bar {
     width: 52px;
@@ -421,6 +430,110 @@
 }
 
 
+.leftfooter {
+    height: 648px;
+    width: 50%;
+    background-color: rgba(48, 93, 82, 1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.vidinfo {
+    height: 461px;
+    width: 472px;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+.vidinfo h2 {
+    width: 444px;
+    height: 52px;
+    font-weight: 700;
+    line-height: 52px;
+    font-size: 44px;
+    color: rgba(255, 255, 255, 1);
+    margin:0 0 26px 0;
+}
+.vidinfo h2 span {
+    color: transparent;
+    -webkit-text-stroke: 1px rgba(255, 255, 255, 1);
+}
+.info h3 {
+    width: 430px;
+    height: 32px;
+    font-weight: 700;
+    line-height: 32px;
+    font-size: 24px;
+    color: rgba(255, 255, 255, 1);
+
+}
+
+.info p {
+    width: 430px;
+    height: 84px;
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 18px;
+    line-height: 28px;
+    margin-top: 8px;
+    margin-left: 42px;
+}
+.cmi {
+    color: rgba(91, 200, 175, 1);
+    width: 17.6px;
+    height: 13.4px;
+
+}
+.checkmark {
+    display: flex;
+    align-items: center;
+    gap: 24.4px;
+}
+
+.rightfooter {
+    height: 648px;
+    width: 50%;
+    background-color: rgba(42, 124, 107, 1);
+}
+.thumbnail{
+    background-image: url(thumbnail.png);
+    height: 648px;
+    width: 749px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.startbutton {
+    background-image: url(Group\ 44.png);
+    height: 208px;
+    width: 208px;
+}
+.footer {
+    height: 648px;
+    width: 1440px;
+    display: flex;
+    flex-direction: row;
+}
+
+.terms {
+    height: 100px;
+    width: 1440px;
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.leftbox {
+    margin-left: 128px;
+}
+.rightbox {
+    margin-right: 129px;
+}
+.terms p{
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 24px;
+}
 
 
 
