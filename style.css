@@ -30,15 +30,19 @@
     margin-left: 0;
     color: #FFFFFFB2;
 }
+.menu a {
+    text-decoration: none;
+    color: #FFFFFFB2;
+}
+.menu a:hover {
+    text-decoration: underline;
+    font-weight: 700;
+}
 
 .nav-home {
     width: 46px;
     margin-left: 351.91px;
     margin-top: 18px;
-}
-.nav-home:hover {
-    text-decoration: underline;
-    font-weight: 700;
 }
 .nav-about {
     width: 52px;
@@ -46,19 +50,11 @@
     margin-top: 18px;
     margin-left: 31px;
 }
-.nav-about:hover {
-    text-decoration: underline;
-    font-weight: 700;
-}
 .nav-contact {
     width: 69px;
     font-weight: 400;
     margin-top: 18px;
     margin-left: 31px;
-}
-.nav-contact:hover {
-    text-decoration: underline;
-    font-weight: 700;
 }
 .nav-bar {
     width: 52px;
@@ -493,7 +489,6 @@
 .rightfooter {
     height: 648px;
     width: 50%;
-    background-color: rgba(42, 124, 107, 1);
 }
 .thumbnail{
     background-image: url(thumbnail.png);
@@ -502,11 +497,22 @@
     display: flex;
     justify-content: center;
     align-items: center;
+    position: relative;
 }
 .startbutton {
     background-image: url(Group\ 44.png);
     height: 208px;
     width: 208px;
+}
+.footlogo {
+    background-image: url(Vector.png);
+    width: 226.09px;
+    height: 35px;
+    position: absolute;
+    right: 35.91px;
+    bottom: 36px;
+    color: rgba(179, 229, 218, 1);
+    background-repeat: no-repeat;
 }
 .footer {
     height: 648px;
@@ -529,10 +535,12 @@
 .rightbox {
     margin-right: 129px;
 }
+
 .terms p{
     font-weight: 400;
     font-size: 14px;
     line-height: 24px;
+    color: rgba(117, 117, 117, 1);
 }
 
 
