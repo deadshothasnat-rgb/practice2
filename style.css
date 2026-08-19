@@ -13,7 +13,6 @@
     display: flex;
     text-align: center;
 }
-
 .logo {
     background-image: url(Vector.png);
     width: 226.09px;
@@ -37,6 +36,7 @@
 .menu a:hover {
     text-decoration: underline;
     font-weight: 700;
+    color: rgba(255, 255, 255, 1);
 }
 
 .nav-home {
@@ -138,38 +138,65 @@
     font-size: 28px;
     color: rgba(255, 255, 255, 1);
 }
-.fill {
+.input-row{
     display: flex;
     height: 48px;
     width: 416px;
-    border-radius: 2px;
     margin-bottom: 16px;
     margin-left: 28px;
     gap: 16px;
+
 }
-.name input, .email input, .country select {
+.input-box {
+    position: relative;
+    width: 200px;
+    height: 48px;
+}
+.input-box input {
+    height: 48px;
+    border-radius: 2px;
     background: transparent;
     border: 1px solid rgba(255, 255, 255, 0.5);
     width: 100%;
-    flex: 1;
     padding: 0px 16px;
-    
-} 
-.reg input::placeholder{
-    color: rgba(255, 255, 255, 0.7);
-    height: 20px;
-    font-size: 16px;
-    font-weight: 400;
-
+    color:rgba(255, 255, 255, 1);
+    outline: none;
 }
-.country{
+.input-box label {
+    position: absolute;
+    top: 50%;
+    left: 16px;
+    transform: translateY(-50%);
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 14px;
+    pointer-events: none;
+    transition: all 0.3s ease;
+}
+.input-box input:focus + label,
+.input-box input:not(:placeholder-shown) + label {
+    top: 0;
+    font-size: 12px;
+    color: white;
+    background: rgba(42, 125, 108, 1);
+}
+.country {
     width: 416px;
+    height: 48px;
+    margin-left: 28px;
+    margin-bottom: 16px;
 }
 .country select {
-    color: rgba(255, 255, 255, 0.7);
     width: 100%;
+    height: 48px;
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    padding: 0 12px;
+    color: rgba(255, 255, 255, 0.7);
+    outline: none;
+}.country select option {
+    background: rgba(42, 125, 108, 1);
+    color: rgba(255, 255, 255, 1);
 }
-
 .submit button {
     background-color: rgba(91, 200, 175, 1);
     width: 221px;
@@ -533,7 +560,7 @@
     margin-left: 128px;
 }
 .rightbox {
-    margin-right: 129px;
+    margin-right: 128px;
 }
 
 .terms p{

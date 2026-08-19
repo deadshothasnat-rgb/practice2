@@ -48,15 +48,30 @@ for as long as possible.
                     <h2>Contact Us</h2>
                     
                     <form>
-                        <div class="name fill">
-                            <input type="text" placeholder="First Name">
-                            <input type="text" placeholder="Last Name">
+                        <div class="input-row">
+                            <div class="input-box">
+                                <input type="text" id="firstName" placeholder=" ">
+                                <label for="firstName">First Name</label>
+                            </div>
+
+                            <div class="input-box">
+                                <input type="text" id="lastName" placeholder=" ">
+                                <label for="lastName">Last Name</label>
+                            </div>
                         </div>
-                        <div class="email fill">
-                            <input type="text" placeholder="Business Email">
-                            <input type="text" placeholder="Company">
+
+                        <div class="input-row">
+                            <div class="input-box">
+                                <input type="email" id="email" placeholder=" ">
+                                <label for="email">Business Email</label>
+                            </div>
+
+                            <div class="input-box">
+                                <input type="text" id="company" placeholder=" ">
+                                <label for="company">Company</label>
+                            </div>
                         </div>
-                        <div class="country fill">
+                        <div class="country">
                             <select>
                                 <option>Country</option>
                                 <option>Bangladesh</option>
@@ -67,13 +82,13 @@ for as long as possible.
                                 <option>Ireland</option>
                                 <option>Norway</option>
                                 <option>Korea</option>
-                        </select>
+                            </select>
                         </div>
                         <div class="submit">
                             <button type="submit">
-                            <i class="fa-solid fa-paper-plane"></i>
-                            Submit
-                        </button>
+                                <i class="fa-solid fa-paper-plane"></i>
+                                Submit
+                            </button>
                         </div>
                         
                     </form>
